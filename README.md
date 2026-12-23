@@ -1,12 +1,26 @@
 # JavaJam Coffee House · AI Barista & Business Insights
 
-A portfolio demo built from the original 2016 JavaJam assignment. Try the same order as both a guest and a shop operator.
+[**Open the live demo →**](https://jamesno.github.io/Javajam-Coffee-House-Website/)
 
-![JavaJam coffee illustration](hills.webp)
+JavaJam turns the original 2016 coffee shop assignment into a working storefront and a business dashboard. Pick a drink, place a simulated order and see how one sale changes the numbers. No account or payment is required.
+
+## Try the AI Barista
+
+Choose **Find my drink** and select **Hot**, **Creamy** and **Honey**. The recommender compares those preferences with the drinks in stock. A large Honey Latte with oat milk costs **$6.60**.
+
+![JavaJam storefront with the AI Barista, menu search and category filters](docs/storefront.jpg)
+
+## Follow the sale
+
+Open [Business insights](https://jamesno.github.io/Javajam-Coffee-House-Website/#insights) in the same browser before and after placing the order. Sales should rise by **$6.60**, the order count should increase by one, and Honey Latte stock should fall by one serving. The chart on the right forecasts order counts for the next seven days.
+
+![Business insights showing seven days of sales, an order forecast and inventory by product](docs/insights.jpg)
+
+The screenshots show sample data. Your totals will vary with the date and orders in your browser.
 
 ## Quick start
 
-Download the branch as a ZIP, extract the folder and open **index.html**. No installation, model keys, CDN or account required. For consistent storage and a local careers demo, run `node server.js` with Node.js 22+ and open http://127.0.0.1:4173. Run `node test.js` to check the model and `node smoke.cjs` to exercise UI logic using simulated DOM elements.
+Download the repository as a ZIP, extract the folder and open **index.html**. No installation, model keys, CDN or account required. For consistent storage and a local careers demo, run `node server.js` with Node.js 22+ and open http://127.0.0.1:4173. Run `node test.js` to check the model and `node smoke.cjs` to exercise UI logic using simulated DOM elements.
 
 1. Open Business insights and select Today. Note sales, orders and Honey Latte stock.
 2. Choose Menu → Find my drink → Hot / Creamy / Honey. Choose a large Honey Latte with oat milk. The total is $6.60.
