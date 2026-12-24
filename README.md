@@ -1,5 +1,7 @@
 # JavaJam Coffee House · AI Barista & Business Insights
 
+[![License MIT](https://img.shields.io/badge/License-MIT-076b57.svg)](LICENSE)
+
 [**Open the live demo →**](https://jamesno.github.io/Javajam-Coffee-House-Website/)
 
 JavaJam turns the original 2016 coffee shop assignment into a working storefront and a business dashboard. Pick a drink, place a simulated order and see how one sale changes the numbers. No account or payment is required.
@@ -34,3 +36,9 @@ Download the repository as a ZIP, extract the folder and open **index.html**. No
 - **Data boundaries** The bag, demo orders and inventory live in one browser under javajam-v2. Clear that key to reset. Use one tab. No shared database, authentication, payments, fulfillment or real business data. The dashboard is visible to every visitor and shows that browser's simulation.
 - **Careers** Static mode validates fictional entries only. The optional Node server accepts same-origin local JSON and writes plaintext records to ~/.javajam-demo/applications.jsonl outside the website. Delete that file to clear test entries. Do not collect personal information or expose the server to the internet. Real hiring would require a production backend, privacy controls, access restrictions and retention policy.
 - **Legacy pages** Home, Menu, Music and Jobs redirect to the new interface. The original music lineup is sample content. New illustration and product photography are AI-generated demo assets. Prices and stock are illustrative.
+
+## License and participation
+
+The [MIT license](LICENSE) applies to original software contributions released by the maintainer to the extent the maintainer holds the relevant rights. Third-party materials retain their own terms. See [copyright](COPYRIGHT.md) and [third-party notices](THIRD_PARTY_NOTICES.md).
+
+[Contributing](CONTRIBUTING.md) · [Reporting a security issue](SECURITY.md)
